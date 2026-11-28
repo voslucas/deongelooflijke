@@ -1,21 +1,21 @@
 {
   "episode": 329,
-  "analyzed": "2026-11-25",
+  "analyzed": "2026-11-28",
   "model": "claude-haiku-5-5",
   "transcript_input": {
-    "characters": 117453,
+    "characters": 113508,
     "segments": 1352,
     "truncated": false
   },
   "usage": {
-    "input_tokens": 58019,
-    "output_tokens": 6944,
+    "input_tokens": 56246,
+    "output_tokens": 7835,
     "cache_read_input_tokens": 0,
     "cache_creation_input_tokens": 3321
   },
   "themes": [
-    "Politiek",
     "Amerika & Trump",
+    "Politiek",
     "Bijbel & Jezus",
     "God & geloof"
   ],
@@ -25,20 +25,53 @@
   "people": [
     {
       "name": "Donald Trump",
-      "note": "Amerikaanse president; centrale figuur in het gesprek over populisme en de midterms",
+      "note": "Amerikaanse president; centrale figuur in het gesprek over populisme, de midterms en religie in de politiek",
       "start_seconds": 76,
       "mention_count": 45,
       "wiki_checked": true,
       "wiki_pageid": 52648,
       "wiki_lang": "nl",
       "wiki_url": "https://nl.wikipedia.org/wiki/Donald_Trump",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/240px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg"
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/250px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg"
+    },
+    {
+      "name": "Richard Nixon",
+      "note": "Amerikaanse president; zijn impopulaire periode na Watergate werd genoemd als vergelijking met 1974",
+      "start_seconds": 181,
+      "mention_count": 1,
+      "wiki_checked": true,
+      "wiki_pageid": 44458,
+      "wiki_lang": "nl",
+      "wiki_url": "https://nl.wikipedia.org/wiki/Richard_Nixon",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Richard_Nixon_presidential_portrait.jpg/250px-Richard_Nixon_presidential_portrait.jpg"
+    },
+    {
+      "name": "Hillary Clinton",
+      "note": "Democratische kandidate in 2016; Van Rossem stelt dat zij Wisconsin verloor door gebrek aan campagne",
+      "start_seconds": 868,
+      "mention_count": 1,
+      "wiki_checked": true,
+      "wiki_pageid": 92599,
+      "wiki_lang": "nl",
+      "wiki_url": "https://nl.wikipedia.org/wiki/Hillary_Clinton",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Hillary_Clinton_by_Gage_Skidmore_4.jpg/250px-Hillary_Clinton_by_Gage_Skidmore_4.jpg"
+    },
+    {
+      "name": "Jon Ossoff",
+      "note": "Democratische senator uit Georgia; campagne rond corruptie en prijzen",
+      "start_seconds": 892,
+      "mention_count": 4,
+      "wiki_checked": true,
+      "wiki_pageid": 5449232,
+      "wiki_lang": "nl",
+      "wiki_url": "https://nl.wikipedia.org/wiki/Jon_Ossoff",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Jon_Ossoff_Senate_Portrait_2021.jpg/250px-Jon_Ossoff_Senate_Portrait_2021.jpg"
     },
     {
       "name": "James Talarico",
-      "note": "Democratische theologiestudent die in Texas won",
-      "start_seconds": 282,
-      "mention_count": 12,
+      "note": "Democratische kandidaat uit Texas, theologiestudent; beroept zich op geloof en de Bijbel",
+      "start_seconds": 754,
+      "mention_count": 8,
       "wiki_checked": true,
       "wiki_pageid": 6076433,
       "wiki_lang": "nl",
@@ -47,94 +80,200 @@
     },
     {
       "name": "Adam Hamilton",
-      "note": "Predikant die in Kansas won, voorheen Republikein",
+      "note": "Predikant die als Democraat de staat Kansas won",
       "start_seconds": 274,
-      "mention_count": 6,
+      "mention_count": 4,
       "wiki_checked": true
-    },
-    {
-      "name": "John Ossoff",
-      "note": "Democratische senator uit Georgia, Joods",
-      "start_seconds": 892,
-      "mention_count": 6,
-      "wiki_checked": true,
-      "wiki_pageid": 5449232,
-      "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Jon_Ossoff",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Jon_Ossoff_Senate_Portrait_2021.jpg/250px-Jon_Ossoff_Senate_Portrait_2021.jpg"
     },
     {
       "name": "Ken Paxton",
-      "note": "Republikeinse kandidaat in Texas die Trump naar voren schoof",
+      "note": "Republikeins kandidaat in Texas, door Trump gesteund; eerder betrokken bij fraudezaken",
       "start_seconds": 1020,
-      "mention_count": 3,
+      "mention_count": 2,
       "wiki_checked": true
     },
     {
-      "name": "Richard Nixon",
-      "note": "Amerikaanse president na Watergate, referentie voor historische verkiezingen van 1974",
-      "start_seconds": 181,
-      "mention_count": 2,
+      "name": "Joe Biden",
+      "note": "Voormalig Democratisch president; kandidaat die volgens Paas niet aantrekkelijk werd geacht",
+      "start_seconds": 961,
+      "mention_count": 1,
       "wiki_checked": true,
-      "wiki_pageid": 44458,
+      "wiki_pageid": 458497,
       "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Richard_Nixon",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Richard_Nixon_presidential_portrait.jpg/240px-Richard_Nixon_presidential_portrait.jpg"
+      "wiki_url": "https://nl.wikipedia.org/wiki/Joe_Biden",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Joe_Biden_presidential_portrait.jpg/250px-Joe_Biden_presidential_portrait.jpg"
     },
     {
-      "name": "Hillary Clinton",
-      "note": "Democratische tegenkandidaat van Trump in 2016",
-      "start_seconds": 868,
-      "mention_count": 2,
+      "name": "Kamala Harris",
+      "note": "Democratische politica, genoemd als een van de kandidaten van de Democraten",
+      "start_seconds": 961,
+      "mention_count": 1,
       "wiki_checked": true,
-      "wiki_pageid": 92599,
+      "wiki_pageid": 3880143,
       "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Hillary_Clinton",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Hillary_Clinton_by_Gage_Skidmore_4.jpg/240px-Hillary_Clinton_by_Gage_Skidmore_4.jpg"
+      "wiki_url": "https://nl.wikipedia.org/wiki/Kamala_Harris",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Kamala_Harris_Vice_Presidential_Portrait.jpg/250px-Kamala_Harris_Vice_Presidential_Portrait.jpg"
     },
     {
-      "name": "Charlie Kirk",
-      "note": "Vermoord activist; begrafenis waar zijn vrouw de moordenaar vergaf",
-      "start_seconds": 1944,
-      "mention_count": 2,
+      "name": "Jimmy Carter",
+      "note": "Democratische president; verloor in 1976 van Ford en won eerder van hem",
+      "start_seconds": 1615,
+      "mention_count": 3,
       "wiki_checked": true,
-      "wiki_pageid": 5923083,
+      "wiki_pageid": 3643,
       "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Charlie_Kirk",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Charlie_Kirk_%2854505912107%29_%28cropped%29.jpg/240px-Charlie_Kirk_%2854505912107%29_%28cropped%29.jpg"
+      "wiki_url": "https://nl.wikipedia.org/wiki/Jimmy_Carter",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Jimmy_Carter_Official_Portrait2_%283x4_cropped%29.jpg/250px-Jimmy_Carter_Official_Portrait2_%283x4_cropped%29.jpg"
     },
     {
-      "name": "Erica Kirk",
-      "note": "Weduwe van Charlie Kirk die vergeving uitsprak",
-      "start_seconds": 1944,
-      "mention_count": 2,
+      "name": "Gerald Ford",
+      "note": "Republikeins president die de verkiezingen van 1976 verloor",
+      "start_seconds": 1615,
+      "mention_count": 1,
       "wiki_checked": true,
-      "wiki_pageid": 6074111,
+      "wiki_pageid": 49390,
       "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Erika_Kirk",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Erika_Kirk%2C_2025_%28cropped%29.jpg/240px-Erika_Kirk%2C_2025_%28cropped%29.jpg"
+      "wiki_url": "https://nl.wikipedia.org/wiki/Gerald_Ford",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Gerald_Ford_presidential_portrait_%28cropped_3%29.jpg/250px-Gerald_Ford_presidential_portrait_%28cropped_3%29.jpg"
     },
     {
-      "name": "Viktor Orbán",
-      "note": "Hongaarse populistische leider",
-      "start_seconds": 1414,
-      "mention_count": 2,
+      "name": "Ronald Reagan",
+      "note": "Republikeins president die Carter in 1980 verpletterend versloeg",
+      "start_seconds": 1628,
+      "mention_count": 1,
       "wiki_checked": true,
-      "wiki_pageid": 790383,
+      "wiki_pageid": 3644,
       "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Viktor_Orb%C3%A1n",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/President_Donald_Trump_hosts_a_bilateral_lunch_meeting_with_Hungarian_Prime_Minister_Viktor_Orban.2_%28cropped%29.jpg/240px-President_Donald_Trump_hosts_a_bilateral_lunch_meeting_with_Hungarian_Prime_Minister_Viktor_Orban.2_%28cropped%29.jpg"
+      "wiki_url": "https://nl.wikipedia.org/wiki/Ronald_Reagan",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Portrait_of_President_Reagan_1981.jpg/250px-Official_Portrait_of_President_Reagan_1981.jpg"
+    },
+    {
+      "name": "Ross Douthat",
+      "note": "Interviewer van Trump in 60 Minutes",
+      "start_seconds": 1826,
+      "mention_count": 1,
+      "wiki_checked": true
+    },
+    {
+      "name": "Paul Krugman",
+      "note": "Amerikaanse econoom die de verkiezingen interpreteerde als bevestiging van nationale waarden",
+      "start_seconds": 1498,
+      "mention_count": 1,
+      "wiki_checked": true,
+      "wiki_pageid": 1430206,
+      "wiki_lang": "nl",
+      "wiki_url": "https://nl.wikipedia.org/wiki/Paul_Krugman",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/P20230814AS-0367_%28cropped%29.jpg/250px-P20230814AS-0367_%28cropped%29.jpg"
+    },
+    {
+      "name": "Benjamin Netanyahu",
+      "note": "Israëlische premier; volgens Van Rossem invloed op Amerikaans buitenlandbeleid",
+      "start_seconds": 1328,
+      "mention_count": 1,
+      "wiki_checked": true,
+      "wiki_pageid": 55419,
+      "wiki_lang": "nl",
+      "wiki_url": "https://nl.wikipedia.org/wiki/Benjamin_Netanyahu",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/250px-Benjamin_Netanyahu%2C_February_2023.jpg"
     },
     {
       "name": "Giorgia Meloni",
-      "note": "Italiaanse premier, populist die een pro-EU buitenlandbeleid voert",
+      "note": "Italiaanse premier; populist die een pro-Europese buitenlandpolitiek voert",
       "start_seconds": 2342,
       "mention_count": 2,
       "wiki_checked": true,
       "wiki_pageid": 5414878,
       "wiki_lang": "nl",
       "wiki_url": "https://nl.wikipedia.org/wiki/Giorgia_Meloni",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sanae_Takaichi_meets_Giorgia_Meloni_01_%28cropped_1%29.jpg/240px-Sanae_Takaichi_meets_Giorgia_Meloni_01_%28cropped_1%29.jpg"
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sanae_Takaichi_meets_Giorgia_Meloni_01_%28cropped_1%29.jpg/250px-Sanae_Takaichi_meets_Giorgia_Meloni_01_%28cropped_1%29.jpg"
+    },
+    {
+      "name": "Mark Rutte",
+      "note": "Voormalig Nederlands premier en NAVO-secretaris-generaal",
+      "start_seconds": 1141,
+      "mention_count": 1,
+      "wiki_checked": true,
+      "wiki_pageid": 12962,
+      "wiki_lang": "nl",
+      "wiki_url": "https://nl.wikipedia.org/wiki/Mark_Rutte",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Mark_Rutte_NATO_Secretary_General_2026_%28cropped%29.jpg/250px-Mark_Rutte_NATO_Secretary_General_2026_%28cropped%29.jpg"
+    },
+    {
+      "name": "Hans van Mierlo",
+      "note": "Oprichter van D66; door Van Rossem als populist gezien",
+      "start_seconds": 2646,
+      "mention_count": 1,
+      "wiki_checked": true,
+      "wiki_pageid": 10381,
+      "wiki_lang": "nl",
+      "wiki_url": "https://nl.wikipedia.org/wiki/Hans_van_Mierlo_%28D66%29",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/H.A.F.M.O._van_Mierlo%2C_minister_van_Defensie.jpg/250px-H.A.F.M.O._van_Mierlo%2C_minister_van_Defensie.jpg"
+    },
+    {
+      "name": "Charles Darwin",
+      "note": "Natuurwetenschapper uit de negentiende eeuw; genoemd in verband met de dood van zijn dochter aan TBC",
+      "start_seconds": 4583,
+      "mention_count": 2,
+      "wiki_checked": true,
+      "wiki_pageid": 4097,
+      "wiki_lang": "nl",
+      "wiki_url": "https://nl.wikipedia.org/wiki/Charles_Darwin",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Charles_Darwin_portrait.jpg/250px-Charles_Darwin_portrait.jpg"
+    },
+    {
+      "name": "Caravaggio",
+      "note": "Schilder; zijn schilderij van de roeping van Mattheus werd door Van Rossem aangehaald",
+      "start_seconds": 2098,
+      "mention_count": 1,
+      "wiki_checked": true,
+      "wiki_pageid": 85400,
+      "wiki_lang": "nl",
+      "wiki_url": "https://nl.wikipedia.org/wiki/Caravaggio_%28schilder%29",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bild-Ottavio_Leoni%2C_Caravaggio.jpg/250px-Bild-Ottavio_Leoni%2C_Caravaggio.jpg"
+    },
+    {
+      "name": "Charlie Kirk",
+      "note": "Conservatieve activist wiens begrafenis en moordenaar werden besproken",
+      "start_seconds": 1944,
+      "mention_count": 1,
+      "wiki_checked": true,
+      "wiki_pageid": 5923083,
+      "wiki_lang": "nl",
+      "wiki_url": "https://nl.wikipedia.org/wiki/Charlie_Kirk",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Charlie_Kirk_%2854505912107%29_%28cropped%29.jpg/250px-Charlie_Kirk_%2854505912107%29_%28cropped%29.jpg"
+    },
+    {
+      "name": "Erica Kirk",
+      "note": "Weduwe van Charlie Kirk, die zei de moordenaar te vergeven",
+      "start_seconds": 1950,
+      "mention_count": 1,
+      "wiki_checked": true,
+      "wiki_pageid": 6074111,
+      "wiki_lang": "nl",
+      "wiki_url": "https://nl.wikipedia.org/wiki/Erika_Kirk",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Erika_Kirk%2C_2025_%28cropped%29.jpg/250px-Erika_Kirk%2C_2025_%28cropped%29.jpg"
+    },
+    {
+      "name": "Vladimir Poetin",
+      "note": "Russische president; Van Rossem zegt dat hij hem haat",
+      "start_seconds": 2309,
+      "mention_count": 2,
+      "wiki_checked": true,
+      "wiki_pageid": 26270,
+      "wiki_lang": "nl",
+      "wiki_url": "https://nl.wikipedia.org/wiki/Vladimir_Poetin",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%B8%D0%BD_%282025-05-22%29_cropped.jpg/250px-%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%B8%D0%BD_%282025-05-22%29_cropped.jpg"
+    },
+    {
+      "name": "Adolf Hitler",
+      "note": "Nazi-leider; gebruikt als voorbeeld over haat en historische analyse",
+      "start_seconds": 2290,
+      "mention_count": 2,
+      "wiki_checked": true,
+      "wiki_pageid": 83,
+      "wiki_lang": "nl",
+      "wiki_url": "https://nl.wikipedia.org/wiki/Adolf_Hitler",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Hitler_portrait_crop.jpg/250px-Hitler_portrait_crop.jpg"
     },
     {
       "name": "Ursula von der Leyen",
@@ -145,73 +284,29 @@
       "wiki_pageid": 1926494,
       "wiki_lang": "nl",
       "wiki_url": "https://nl.wikipedia.org/wiki/Ursula_von_der_Leyen",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ursula_von_der_Leyen_2024.jpg/240px-Ursula_von_der_Leyen_2024.jpg"
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ursula_von_der_Leyen_2024.jpg/250px-Ursula_von_der_Leyen_2024.jpg"
     },
     {
-      "name": "Mark Rutte",
-      "note": "Voormalig Nederlands premier en NAVO-secretaris-generaal",
-      "start_seconds": 1141,
-      "mention_count": 2,
-      "wiki_checked": true,
-      "wiki_pageid": 12962,
-      "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Mark_Rutte",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Mark_Rutte_NATO_Secretary_General_2026_%28cropped%29.jpg/240px-Mark_Rutte_NATO_Secretary_General_2026_%28cropped%29.jpg"
-    },
-    {
-      "name": "Benjamin Netanyahu",
-      "note": "Israëlische premier; Trump zou op zijn voorspraak tegen Iran zijn opgetreden",
-      "start_seconds": 1328,
+      "name": "Abdul El-Sayed",
+      "note": "Democratische senaatskandidaat in Michigan; eerste moslim die senator werd",
+      "start_seconds": 3289,
       "mention_count": 1,
       "wiki_checked": true,
-      "wiki_pageid": 55419,
+      "wiki_pageid": 6077017,
       "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Benjamin_Netanyahu",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/240px-Benjamin_Netanyahu%2C_February_2023.jpg"
+      "wiki_url": "https://nl.wikipedia.org/wiki/Abdul_El-Sayed",
+      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_%28cropped%29.jpg/250px-Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_%28cropped%29.jpg"
     },
     {
-      "name": "Vladimir Poetin",
-      "note": "Russische president",
-      "start_seconds": 3068,
-      "mention_count": 2,
-      "wiki_checked": true,
-      "wiki_pageid": 26270,
-      "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Vladimir_Poetin",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%B8%D0%BD_%282025-05-22%29_cropped.jpg/240px-%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%B8%D0%BD_%282025-05-22%29_cropped.jpg"
-    },
-    {
-      "name": "Adolf Hitler",
-      "note": "Historische figuur, als voorbeeld voor de taak van de historicus",
-      "start_seconds": 2290,
-      "mention_count": 2,
-      "wiki_checked": true,
-      "wiki_pageid": 83,
-      "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Adolf_Hitler",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Hitler_portrait_crop.jpg/240px-Hitler_portrait_crop.jpg"
-    },
-    {
-      "name": "Paul Krugman",
-      "note": "Amerikaanse econoom die de verkiezingen als bevestiging van democratische waarden duidt",
-      "start_seconds": 1498,
-      "mention_count": 1,
-      "wiki_checked": true,
-      "wiki_pageid": 1430206,
-      "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Paul_Krugman",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/P20230814AS-0367_%28cropped%29.jpg/240px-P20230814AS-0367_%28cropped%29.jpg"
-    },
-    {
-      "name": "Ross Douthat",
-      "note": "Interviewer van Trump in 60 Minutes",
-      "start_seconds": 1826,
+      "name": "Tineke Beekman",
+      "note": "Filosoof die in een eerdere aflevering over depolitisering sprak",
+      "start_seconds": 2776,
       "mention_count": 1,
       "wiki_checked": true
     },
     {
       "name": "Gerard Joling",
-      "note": "Nederlandse zanger, door Van Rossem als mogelijke presidentskandidaat genoemd",
+      "note": "Nederlandse zanger en presentator; door Van Rossem als mogelijke politicus genoemd",
       "start_seconds": 1765,
       "mention_count": 1,
       "wiki_checked": true,
@@ -219,228 +314,174 @@
       "wiki_lang": "nl",
       "wiki_url": "https://nl.wikipedia.org/wiki/Gerard_Joling",
       "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Gerard_Joling_%28De_Toppers%29.jpg/250px-Gerard_Joling_%28De_Toppers%29.jpg"
-    },
-    {
-      "name": "Hans van Mierlo",
-      "note": "Oprichter van D66, die volgens Van Rossem populistisch was",
-      "start_seconds": 2646,
-      "mention_count": 1,
-      "wiki_checked": true,
-      "wiki_pageid": 10381,
-      "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Hans_van_Mierlo_%28D66%29",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/H.A.F.M.O._van_Mierlo%2C_minister_van_Defensie.jpg/250px-H.A.F.M.O._van_Mierlo%2C_minister_van_Defensie.jpg"
-    },
-    {
-      "name": "Willem Drees",
-      "note": "Naoorlogse PvdA-premier, geen populist volgens Van Rossem",
-      "start_seconds": 2665,
-      "mention_count": 1,
-      "wiki_checked": true,
-      "wiki_pageid": 10747,
-      "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Willem_Drees",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Willem_Drees_1958.jpg/240px-Willem_Drees_1958.jpg"
-    },
-    {
-      "name": "Tineke Beekman",
-      "note": "Filosoof die eerder te gast was in de podcast",
-      "start_seconds": 2776,
-      "mention_count": 1,
-      "wiki_checked": true
-    },
-    {
-      "name": "Caravaggio",
-      "note": "Schilder van de roeping van Matteüs",
-      "start_seconds": 2098,
-      "mention_count": 1,
-      "wiki_checked": true,
-      "wiki_pageid": 85400,
-      "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Caravaggio_%28schilder%29",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bild-Ottavio_Leoni%2C_Caravaggio.jpg/250px-Bild-Ottavio_Leoni%2C_Caravaggio.jpg"
-    },
-    {
-      "name": "Charles Darwin",
-      "note": "Natuuronderzoeker die zijn dochter verloor aan TBC",
-      "start_seconds": 4583,
-      "mention_count": 1,
-      "wiki_checked": true,
-      "wiki_pageid": 4097,
-      "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Charles_Darwin",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Charles_Darwin_portrait.jpg/240px-Charles_Darwin_portrait.jpg"
-    },
-    {
-      "name": "Wiersma",
-      "note": "Voormalig Nederlands minister, als voorbeeld van korte ministersperiodes",
-      "start_seconds": 1685,
-      "mention_count": 1,
-      "wiki_checked": true,
-      "wiki_pageid": 4776573,
-      "wiki_lang": "nl",
-      "wiki_url": "https://nl.wikipedia.org/wiki/Dennis_Wiersma",
-      "wiki_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Dennis_Wiersma_over_Leren_voor_het_Examen%2C_2022.png/250px-Dennis_Wiersma_over_Leren_voor_het_Examen%2C_2022.png"
     }
   ],
   "books": [],
   "bible_refs": [
     {
+      "ref": "Mattheus 5",
+      "note": "De Bergrede, door Boogerd als bron van radicale uitspraken van Jezus genoemd",
+      "start_seconds": 3628
+    },
+    {
+      "ref": "Mattheus 22:37-39",
+      "note": "Liefde voor God en de naaste als de twee geboden, aangehaald in de toespraak van Talarico",
+      "start_seconds": 3164
+    },
+    {
+      "ref": "Micha 6:8",
+      "note": "Recht doen, barmhartigheid liefhebben en nederig wandelen met God, geciteerd door Paas",
+      "start_seconds": 3187
+    },
+    {
       "ref": "Mattheus 22:21",
-      "note": "Geef aan de keizer wat van de keizer is; gezien als zaadje van scheiding van kerk en staat",
+      "note": "'Geef aan de keizer wat van de keizer is', besproken als mogelijk zaadje van scheiding van kerk en staat",
       "start_seconds": 4021
     },
     {
       "ref": "Marcus 3:4",
-      "note": "Het is toegestaan nuttige dingen te doen op de sabbat",
-      "start_seconds": 4091
+      "note": "Van Rossem haalt aan dat Jezus zegt dat nuttig doen op de sabbat is toegestaan",
+      "start_seconds": 4088
     }
   ],
   "places": [
     "Nieuwegein",
-    "Kansas",
     "Texas",
+    "Kansas",
     "Georgia",
     "Michigan",
     "Wisconsin",
-    "Verenigde Staten",
+    "Hongarije",
     "Brazilië",
     "Servië",
-    "Hongarije",
     "Italië",
-    "Saksen-Anhalt",
-    "Zwolle",
-    "Melbourne",
     "Frankrijk",
-    "Rusland",
-    "China"
+    "Verenigd Koninkrijk",
+    "Saksen-Anhalt",
+    "Melbourne",
+    "Oekraïne",
+    "Den Haag",
+    "Leeuwarden"
   ],
-  "summary_tldr": "Maarten van Rossem blikt met David Boogerd en Stefan Paas terug op de Amerikaanse midterms, die hij ziet als een verpletterende afwijzing van het 'circus Trump' en een bewijs dat kiezers zwevend zijn geworden. Het gesprek gaat over de (on)betrouwbaarheid van de democratie, de rol van religie in de Amerikaanse politiek en of Jezus' radicale boodschap politiek vertaald kan worden. Van Rossem sluit af met een techno-optimistisch en vrij optimistisch perspectief op de vooruitgang van de mensheid.",
+  "summary_tldr": "Historicus Maarten van Rossem blikt met Stefan Paas en David Boogerd terug op de Amerikaanse midterms, die volgens hem het circus Trump hebben afgeserveerd, en vraagt zich af of het populisme aan het einde is. Het gesprek gaat over democratie, verzuiling, de rol van religie in de politiek en de vraag hoe radicaal de boodschap van Jezus is. Van Rossem sluit af met een voorzichtig optimisme over wetenschap en technologie.",
   "summary_points": [
-    "De Amerikaanse midterms worden gezien als een grote nederlaag voor het Trump-circus en mogelijk het einde van een populistisch tijdperk.",
-    "Van Rossem betwijfelt of kiezers wel voldoende kennis hebben, en ziet de verzuiling als een stabiliserend ordenend principe dat verdwenen is.",
-    "Democraten benadrukten in 2026 hun geloof en Bijbelse taal, terwijl dat voorheen vooral bij Republikeinen hoorde.",
-    "Stefan Paas bespreekt Trumps weigering om zijn vijanden te vergeven, en Van Rossem ziet dit als teken van ego boven relatie.",
-    "Van Rossem pleit voor depolitisering van complexe vraagstukken, zoals de Deltawerken, en verdedigt een beperkte democratie.",
-    "Het debat over voorverkiezingen en gekozen leiders laat zien dat radicalen vaak worden gekozen.",
-    "Van Rossem vindt dat de boodschap van Jezus te radicaal is om in wetgeving of partijpolitiek te vangen, en dat overheidsbeleid op recht moet steunen en niet op liefde.",
-    "Mensenrechten worden door Van Rossem vooral aan de Verlichting toegeschreven, terwijl Paas en historici ook christelijke wortels zien.",
-    "Van Rossem noemt zichzelf een techno-optimist en wijst op de sterke verbetering van levensverwachting en kindersterfte.",
-    "Het gesprek eindigt met de oproep om te stoppen met bemande ruimtevaart."
+    "De Amerikaanse midterms gaven de Democraten een grote overwinning, wat Van Rossem als een verpletterende afwijzing van het circus Trump ziet.",
+    "Van Rossem stelt dat populisme wereldwijd aan kracht verliest, maar Paas ziet populisme als een blijvende stijl die van links of rechts kan komen.",
+    "Van Rossem betreurt het verdwijnen van de verzuiling, omdat zwevende kiezers gevoeliger zijn voor manipulatie door de media.",
+    "Van Rossem is sceptisch over gekozen burgemeesters en minister-presidenten en pleit voor meer depolitisering van complexe kwesties.",
+    "Democraten als Talarico en Hamilton maakten de Bijbel en het geloof weer zichtbaar, wat Paas verklaart uit een nieuwe generatie politici.",
+    "Van Rossem vindt dat het georganiseerde christendom weinig met de radicale prediking van Jezus te maken heeft.",
+    "Paas benadrukt dat overheidsbeleid in termen van recht moet worden geformuleerd, niet in termen van liefde.",
+    "Trumps weigering om zijn vijanden te vergeven wordt door Paas gezien als teken van zijn ego.",
+    "Van Rossem ziet de historische vooruitgang door wetenschap en technologie als reden voor optimisme."
   ],
   "chapters": [
     {
       "start_seconds": 0,
-      "title": "Einde van het populisme?",
-      "summary": "Boogerd introduceert de vraag of de magie van populistische leiders is uitgewerkt, met verwijzingen naar Brazilië, Servië en Hongarije."
+      "title": "Inleiding en het einde van het populisme?",
+      "summary": "Boogerd introduceert de vraag of het populisme voorbij is, met verwijzing naar verkiezingsnederlagen in Brazilië, Servië en Hongarije."
     },
     {
-      "start_seconds": 67,
-      "title": "Het wonder van Amerika",
-      "summary": "Van Rossem duidt de midterms als historische verkiezingen en bespreekt de kaartverschuiving in Texas en Kansas."
+      "start_seconds": 144,
+      "title": "De Amerikaanse midterms",
+      "summary": "Van Rossem en Paas analyseren de uitslag, de rol van Kansas en Texas en de campagnes van nieuwe Democratische kandidaten."
     },
     {
-      "start_seconds": 543,
-      "title": "Kiezer, democratie en verzuiling",
-      "summary": "Van Rossem stelt dat kiezers zwevend en slecht geïnformeerd zijn, en betreurt het verdwijnen van de verzuiling."
+      "start_seconds": 773,
+      "title": "Democratie, kiezers en verzuiling",
+      "summary": "Van Rossem vraagt zich af waarom kiezers Trump steunen en betreurt het verdwijnen van de verzuiling, terwijl Paas de zwevende kiezer en luie zittende partijen benadrukt."
     },
     {
-      "start_seconds": 1811,
-      "title": "Trump, vergeving en evangelicals",
-      "summary": "Paas analyseert een interview waarin Trump weigert zijn vijanden te vergeven, en het gesprek gaat over religieuze steun voor Trump."
+      "start_seconds": 1452,
+      "title": "Economie, corruptie en populisme",
+      "summary": "Het gesprek gaat over prijzen, corruptie en AI als verklaring voor de stemmingsomslag, en over of populisme links of rechts kan zijn."
     },
     {
-      "start_seconds": 2324,
-      "title": "Populisme in Europa en Nederland",
-      "summary": "Van Rossem bespreekt Meloni, de EU en D66 als populistische partij, en pleit voor depolitisering van complexe kwesties."
+      "start_seconds": 1821,
+      "title": "Trump, haat en vergeving",
+      "summary": "Een interviewfragment waarin Trump weigert zijn vijanden te vergeven, dient als aanleiding voor een gesprek over haat en theologische betekenis."
     },
     {
       "start_seconds": 3144,
-      "title": "Democraten en de Bijbel",
-      "summary": "Het gesprek gaat over Democratische kandidaten met geloof, de God gap en de verschuiving in religieuze politiek."
+      "title": "Religie, politiek en de radicale Jezus",
+      "summary": "Van Rossem stelt dat de boodschap van Jezus niet politiek vertaald kan worden, terwijl Paas en Boogerd wijzen op de Bergrede en de scheiding van kerk en staat."
     },
     {
-      "start_seconds": 4020,
-      "title": "Jezus, recht en christendom",
-      "summary": "Van Rossem vindt de boodschap van Jezus te radicaal voor politiek, en Paas nuanceert met de scheiding van kerk en staat en mensenrechten."
-    },
-    {
-      "start_seconds": 4442,
-      "title": "Optimisme en afsluiting",
-      "summary": "Van Rossem verklaart zich een techno-optimist, wijst op verbeteringen in de wereld en sluit af met aankondigingen."
+      "start_seconds": 4320,
+      "title": "Techno-optimisme en afsluiting",
+      "summary": "Van Rossem beschrijft zijn optimisme over wetenschap, dalende kindersterfte en de krimpende wereldbevolking, waarna het gesprek wordt afgesloten."
     }
   ],
   "highlights": [
     {
-      "start_seconds": 235,
-      "speaker": "Maarten van Rossem",
-      "text": "Ik was tevreden dat het circus Trump gewoon afgedynamiteerd is.",
-      "note": "Een scherpe samenvatting van zijn visie op de midterms."
+      "start_seconds": 1909,
+      "speaker": "Donald Trump",
+      "text": "I probably cannot do that now because I do hate some of my enemies and I always will.",
+      "note": "Een openlijke weigering om te vergeven, die laat zien hoe Paas en Van Rossem het verschil tussen ego en relatie beschouwen."
     },
     {
-      "start_seconds": 2045,
+      "start_seconds": 2040,
       "speaker": "Maarten van Rossem",
-      "text": "Er staan weinig dingen in het Nieuwe Testament die zo weinig te maken hebben met de prediking van Jezus als het geïnstitutionaliseerde christendom.",
-      "note": "Een provocerende kritiek op de kerk die het gesprek over religie en politiek scherp maakt."
+      "text": "Er zijn weinig dingen die zo weinig te maken hebben met de prediking van Jezus als het geïnstitutionaliseerde christendom.",
+      "note": "Een scherpe kritiek op de kerk die de discussie over geloof en politiek aanzienlijk verscherpt."
     },
     {
-      "start_seconds": 2201,
-      "speaker": "Maarten van Rossem",
-      "text": "Haat is een slopend gevoel.",
-      "note": "Een persoonlijke reflectie die contrasteert met Trumps uitspraken over haat."
+      "start_seconds": 3787,
+      "speaker": "Stefan Paas",
+      "text": "Overheidsbeleid moet in termen van recht worden uitgedrukt, want liefde wordt snel glibberig.",
+      "note": "Een theologisch onderscheid tussen liefde en recht dat de kern van de discussie over religie en politiek vormt."
     },
     {
-      "start_seconds": 2616,
+      "start_seconds": 4207,
       "speaker": "Maarten van Rossem",
-      "text": "D66 was de eerste populistische partij.",
-      "note": "Een onverwachte stelling die de definitie van populisme ter discussie stelt."
+      "text": "Jezus zou het niet fijn vinden; dat is eigenlijk mijn kernboodschap.",
+      "note": "Een stellige uitspraak over wat Jezus zou denken, die door Boogerd wordt gekoppeld aan de stelligheid van calvinistische predikers."
     },
     {
-      "start_seconds": 4434,
+      "start_seconds": 4353,
       "speaker": "Maarten van Rossem",
-      "text": "Zonder de vorderingen van de westerse wetenschap was ik voor mijn zestigste dood gegaan.",
-      "note": "Een persoonlijk en ontroerend argument voor zijn optimisme over vooruitgang."
+      "text": "De gemiddelde wereldburger is er beter aan toe dan ooit in de geschiedenis van de mensheid.",
+      "note": "Een optimistische blik op vooruitgang die sterk contrasteert met de pessimistische toon van het politieke gesprek."
     }
   ],
   "keywords": [
     "populisme",
-    "Donald Trump",
+    "Trump",
     "midterms",
-    "democratie",
     "verzuiling",
-    "evangelicals",
+    "zwevende kiezer",
+    "democratie",
     "Bergrede",
-    "mensenrechten",
-    "Verlichting",
+    "christelijk nationalisme",
     "depolitisering",
     "techno-optimisme",
-    "vergeving"
+    "evangelicals"
   ],
   "quotes": [
     "Is de magie van het populisme uitgewerkt?",
-    "Want niet alleen het 'circus Trump' werd afgeserveerd",
-    "En waarom vindt hij Jezus te radicaal voor het christendom?"
+    "Niet alleen het 'circus Trump' werd afgeserveerd; ook in landen als Brazilië, Servië en Hongarije verloren populistische leiders onlangs verkiezingen.",
+    "Lang leek het alsof de Republikeinen het alleenrecht op Jezus hadden."
   ],
   "similar": [
     {
-      "n": 305,
-      "reason": "Zelfde gast Maarten van Rossem; politiek, God en geloof, grote verhalen"
-    },
-    {
-      "n": 315,
-      "reason": "Zelfde gast Van Rossem; Amerika & Trump, politiek en God & geloof"
+      "n": 330,
+      "reason": "Zelfde thema's: Trump, politiek en Bijbel/Jezus, met Amerikaanse denker over christendom en politiek"
     },
     {
       "n": 236,
-      "reason": "Amerika & Trump, Bijbel & Jezus en geschiedenis; Amerikaanse neergang en Europa"
+      "reason": "Amerika-Trump, religie en Bijbel/Jezus, met Beatrice de Graaf over Amerika's afglijden"
     },
     {
-      "n": 241,
-      "reason": "Denkers achter Trump; Amerika & Trump, God & geloof, filosofie"
+      "n": 309,
+      "reason": "Trump en politiek vanuit God en geloof, met sterke-man-leiders en wereldorde"
     },
     {
       "n": 219,
-      "reason": "Trumps overwinning met culturele en religieuze duiding; Amerika, God en politiek"
+      "reason": "Trumps herverkiezing duiden vanuit cultuur en religie, zoals in deze aflevering"
+    },
+    {
+      "n": 312,
+      "reason": "Trump, Amerikaanse politiek en denkers achter het politieke denken, met historicus Boekestijn"
     }
   ],
   "similar_status": "complete",
