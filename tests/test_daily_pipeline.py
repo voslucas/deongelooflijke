@@ -172,6 +172,25 @@ def test_biographies_use_analysis_guests_instead_of_feed_heuristics(tmp_path, mo
     assert episodes[1]['g'] == ['Existing guest']
 
 
+@pytest.mark.parametrize('width', [240, 100, 250])
+def test_wikipedia_cache_normalizes_thumbnails_without_searching(monkeypatch, width):
+    search = Mock(side_effect=AssertionError('cached results must not trigger a search'))
+    monkeypatch.setattr(wiki, 'wiki_search', search)
+    base = '//thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Portrait.jpg/'
+    cache = {'nl:Person': [
+        {'pageid': 1, 'thumbnail_url': f'{base}{width}px-Portrait.jpg?old=1'},
+        {'pageid': 2, 'thumbnail_url': ''},
+    ], 'nl:Missing': []}
+
+    results = wiki.wiki_search_cached('Person', 'nl', cache)
+
+    assert results[0] == {'pageid': 1, 'thumbnail_url': f'https:{base}250px-Portrait.jpg'}
+    assert results[1]['thumbnail_url'] == ''
+    assert cache['nl:Person'] == results
+    assert wiki.wiki_search_cached('Missing', 'nl', cache) == []
+    search.assert_not_called()
+
+
 def test_wikipedia_network_failure_is_retried_not_marked_as_no_match(monkeypatch):
     monkeypatch.setattr(wiki, 'wiki_search', lambda *args: None)
     cache = {}

@@ -85,6 +85,12 @@ def _wiki_get(url: str, retries: int = 4) -> dict:
     return {}
 
 
+def _normalize_thumbnail_url(url: str) -> str:
+    if url.startswith('//'):
+        url = 'https:' + url
+    return re.sub(r'/\d+px-', '/250px-', url).split('?')[0]
+
+
 def wiki_search(name: str, lang: str = 'nl') -> list[dict] | None:
     """Search Wikipedia via the Core REST API.
 
@@ -99,11 +105,8 @@ def wiki_search(name: str, lang: str = 'nl') -> list[dict] | None:
         results = []
         for page in data.get('pages', []):
             thumb = page.get('thumbnail') or {}
-            img = thumb.get('url', '')
-            if img.startswith('//'):
-                img = 'https:' + img
             # Bump thumbnail to 250px — a standard Wikimedia size (pattern: /Npx-filename)
-            img = re.sub(r'/\d+px-', '/250px-', img).split('?')[0]
+            img = _normalize_thumbnail_url(thumb.get('url', ''))
             results.append({
                 'title':         page.get('title', ''),
                 'key':           page.get('key', ''),
@@ -125,6 +128,8 @@ def wiki_search_cached(name: str, lang: str, cache: dict) -> list[dict]:
     """
     key = f'{lang}:{name}'
     if key in cache:
+        for candidate in cache[key]:
+            candidate['thumbnail_url'] = _normalize_thumbnail_url(candidate.get('thumbnail_url', ''))
         return cache[key]
     results = wiki_search(name, lang)
     if results is None:
