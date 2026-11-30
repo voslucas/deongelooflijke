@@ -3,7 +3,8 @@
 Usage:
     python scripts/1_parse_feed.py [feed.xml]
 
-Default feed path: data/raw/feed.xml
+Without a path, download the latest feed to data/raw/feed.xml before parsing.
+Pass a feed path explicitly to parse a saved snapshot without network access.
 Outputs:
     data/intermediate/raw.json        (all episodes, legacy format for scripts 2–3)
     data/feed/{n}.json                (per-episode feed snapshot, for analysis pipeline)
@@ -12,6 +13,7 @@ import re, json, html, sys, datetime
 from xml.etree import ElementTree as ET
 from email.utils import parsedate_to_datetime
 import pathlib
+from fetch_feed import fetch_feed, FEED_URL
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT_INTERMEDIATE = ROOT / 'data' / 'intermediate'
@@ -69,7 +71,13 @@ def parse_feed(feed_path):
 
 
 def main():
-    feed_path = sys.argv[1] if len(sys.argv) > 1 else str(ROOT / 'data' / 'raw' / 'feed.xml')
+    if len(sys.argv) > 1:
+        feed_path = pathlib.Path(sys.argv[1])
+    else:
+        feed_path = ROOT / 'data' / 'raw' / 'feed.xml'
+        print(f'Downloading latest feed from {FEED_URL} …')
+        count = fetch_feed(feed_path)
+        print(f'  {count} episodes downloaded')
     print(f'Parsing {feed_path} …')
     eps = parse_feed(feed_path)
     print(f'  {len(eps)} episodes parsed ({sum(1 for e in eps if e["n"] is None)} without number)')

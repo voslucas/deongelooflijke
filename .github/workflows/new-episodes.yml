@@ -39,7 +39,7 @@ jobs:
 
       - name: Build episode records
         run: |
-          python scripts/1_parse_feed.py
+          python scripts/1_parse_feed.py data/raw/feed.xml
           python scripts/2_extract_guests.py
           python scripts/3_build_episode_data.py
 

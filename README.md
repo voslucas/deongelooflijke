@@ -227,13 +227,28 @@ The analyser now defaults to Haiku and sends the complete transcript.
 
 ### 1. Parse the feed
 
-Download the RSS feed and save it as `data/raw/feed.xml`, then:
+The parser downloads and validates the latest RSS feed before parsing it:
 
 ```bash
-python scripts/1_parse_feed.py          # → data/intermediate/raw.json + data/feed/
+python scripts/1_parse_feed.py          # refresh RSS → data/intermediate/raw.json + data/feed/
 python scripts/2_extract_guests.py      # → data/intermediate/eps1.json
 python scripts/3_build_episode_data.py  # → data/episodes.json
 ```
+
+For offline parsing of a saved snapshot, pass its path explicitly:
+`python scripts/1_parse_feed.py data/raw/feed.xml`. Download failures stop the
+default command without replacing the previous snapshot or parsing stale data.
+
+After transcription and analysis, run all remaining enrichment in one command:
+
+```bash
+python scripts/process_new_episodes.py --episode 332 --enrich-only
+```
+
+This runs Wikipedia enrichment, book details, guest biographies, word statistics,
+the mentioned-person registry, book covers and person images. It requires an
+existing transcript and analysis, preserves speakers and audio, and resumes
+unfinished enrichment on reruns. Covers and images are checked across the archive.
 
 ### 2. Transcribe episodes (requires Azure)
 

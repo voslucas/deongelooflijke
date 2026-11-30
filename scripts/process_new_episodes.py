@@ -46,7 +46,11 @@ def run(script, *args):
                    env={**os.environ, 'PYTHONUTF8': '1', 'PYTHONUNBUFFERED': '1'})
 
 
-def process_episode(key):
+def process_episode(key, *, enrich_only=False):
+    if enrich_only:
+        for kind in ('transcripts', 'analysis'):
+            if not (ROOT / f'data/{kind}/{key}.json').exists():
+                raise RuntimeError(f'--enrich-only requires data/{kind}/{key}.json')
     status_path = STATUS_DIR / f'{key}.json'
     status = read_json(status_path, {'episode': key, 'steps': {}, 'complete': False})
     status['complete'] = False
@@ -97,19 +101,24 @@ def process_episode(key):
             raise RuntimeError(f'Word index missing episode {key}')
 
     try:
-        step('transcript', transcribe)
-        step('speakers', identify)
-        step('analysis', analyse)
+        if not enrich_only:
+            step('transcript', transcribe)
+            step('speakers', identify)
+            step('analysis', analyse)
         step('wikipedia', lambda: run('8_enrich_people_wiki.py', '--episode', key))
         step('book_details', lambda: run('9_enrich_books_detail.py', '--episode', key))
         step('guest_bios', lambda: run('enrich_guest_bios.py', '--episode', key))
         step('word_statistics', index_words)
         step('mentioned_persons', lambda: run('10_collect_persons.py'))
+        if enrich_only:
+            step('book_covers', lambda: run('book_covers.py'))
+            step('person_images', lambda: run('person_images.py'))
         status['complete'] = True
         status.pop('error', None)
         save()
         # Identification needs the audio; delete only once all stages succeed.
-        (ROOT / f'data/mp3/{key}.mp3').unlink(missing_ok=True)
+        if not enrich_only:
+            (ROOT / f'data/mp3/{key}.mp3').unlink(missing_ok=True)
     except Exception as exc:
         status['error'] = str(exc)
         save()
@@ -122,7 +131,11 @@ def main():
     group.add_argument('--episode', help='Process one episode (held episodes are refused)')
     group.add_argument('--all-pending', action='store_true')
     group.add_argument('--plan', action='store_true', help='List pending keys without changing anything')
+    parser.add_argument('--enrich-only', action='store_true',
+                        help='With --episode: enrich existing analysis, including covers and images; preserve transcript and speakers')
     args = parser.parse_args()
+    if args.enrich_only and not args.episode:
+        parser.error('--enrich-only requires --episode')
     held = read_json(ROOT / 'data/pipeline-settings.json', {}).get('held_episodes', [])
     if args.episode in held:
         parser.error(f'Episode {args.episode} is held in data/pipeline-settings.json')
@@ -137,7 +150,7 @@ def main():
                 output.write(f'has_pending={str(bool(keys)).lower()}\n')
         return
     for key in keys:
-        process_episode(key)
+        process_episode(key, enrich_only=args.enrich_only)
 
 
 if __name__ == '__main__':

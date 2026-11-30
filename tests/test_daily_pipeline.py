@@ -142,6 +142,42 @@ def test_failed_stage_resumes_without_repeating_completed_work(tmp_path, monkeyp
     assert json.loads((tmp_path / 'data/processing/328.json').read_text())['complete']
 
 
+def test_enrichment_only_preserves_transcript_speakers_and_audio(tmp_path, monkeypatch):
+    monkeypatch.setattr(pipeline, 'ROOT', tmp_path)
+    monkeypatch.setattr(pipeline, 'STATUS_DIR', tmp_path / 'data/processing')
+    transcript = tmp_path / 'data/transcripts/332.json'
+    write_json(transcript, {'speakers': [{'id': 'S1', 'name': 'Manually corrected'}]})
+    original = transcript.read_bytes()
+    write_json(tmp_path / 'data/analysis/332.json', {'similar_status': 'failed'})
+    write_json(tmp_path / 'data/word_index.json', {'332': {}})
+    audio = tmp_path / 'data/mp3/332.mp3'
+    audio.parent.mkdir(parents=True)
+    audio.write_bytes(b'audio')
+    calls = []
+    monkeypatch.setattr(pipeline, 'run', lambda script, *args: calls.append(script))
+    pipeline.process_episode('332', enrich_only=True)
+    assert calls == ['8_enrich_people_wiki.py', '9_enrich_books_detail.py',
+                     'enrich_guest_bios.py', '9_build_word_index.py',
+                     '10_collect_persons.py', 'book_covers.py', 'person_images.py']
+    assert transcript.read_bytes() == original
+    assert audio.read_bytes() == b'audio'
+    calls.clear()
+    pipeline.process_episode('332', enrich_only=True)
+    assert calls == []
+
+
+@pytest.mark.parametrize('missing', ['transcripts', 'analysis'])
+def test_enrichment_only_requires_existing_inputs(tmp_path, monkeypatch, missing):
+    monkeypatch.setattr(pipeline, 'ROOT', tmp_path)
+    monkeypatch.setattr(pipeline, 'STATUS_DIR', tmp_path / 'data/processing')
+    other = 'analysis' if missing == 'transcripts' else 'transcripts'
+    write_json(tmp_path / f'data/{other}/332.json', {})
+    monkeypatch.setattr(pipeline, 'run', Mock(side_effect=AssertionError('Must not run')))
+    with pytest.raises(RuntimeError, match=f'data/{missing}/332.json'):
+        pipeline.process_episode('332', enrich_only=True)
+    assert not (tmp_path / 'data/processing/332.json').exists()
+
+
 @pytest.mark.parametrize('payload', [b'<html>Not a feed</html>', b'<rss><channel/></rss>'])
 def test_feed_failure_preserves_previous_snapshot(tmp_path, monkeypatch, payload):
     destination = tmp_path / 'feed.xml'
